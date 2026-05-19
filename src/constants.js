@@ -1,0 +1,27 @@
+export const GAME_WIDTH = 1280;
+export const GAME_HEIGHT = 720;
+
+export const COLORS = {
+  RED: 0xDC2626,
+  RED_DARK: 0xB91C1C,
+  BLUE: 0x1E40AF,
+  LTBLUE: 0x3B82F6,
+  WHITE: 0xFFFFFF,
+  GOLD: 0xF59E0B,
+  GOLD_DARK: 0x92400E,
+  GREEN: 0x10B981,
+  GREEN_DARK: 0x047857,
+  NAVY: 0x0F172A,
+  STEEL: 0x44403C,
+  STEEL_BODY: 0x1C1917,
+  STEEL_BELT: 0x0C0A09,
+  STEEL_LIGHT: 0x78716C,
+  WOOD: 0x78350F,
+  WOOD_LIGHT: 0x92400E,
+  TILE_LIGHT: 0xFFF1F1,
+  TILE_DARK: 0xFECACA,
+};
+
+export const FONTS = {
+  pixel: { fontFamily: '"Press Start 2P"', color: '#FFFFFF' },
+};
